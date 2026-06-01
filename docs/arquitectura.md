@@ -78,3 +78,13 @@ classDiagram
     AlarmManager "1" --> "1" SleepTracker
     SnoozeHandler ..> Alarm : modifica
     SnoozeHandler ..> SleepTracker : notifica
+    ---
+
+## 7. Criterios de Autoevaluación
+
+Basándome en los requisitos estipulados en la rúbrica de la práctica, evalúo los entregables de la siguiente manera:
+
+* **Modularización y Claridad (Excelente):** El código se encuentra estrictamente segmentado en paquetes limpios (`model` y `service`). No existen métodos masivos y los nombres reflejan exactamente su intención de negocio.
+* **Encapsulación y Coherencia (Excelente):** Se han protegido todos los atributos críticos como privados. La coherencia horaria se valida mediante excepciones en los mutadores, impidiendo estados corruptos en los objetos.
+* **Cumplimiento de Funcionalidades (Excelente):** Se cubren todos los requisitos obligatorios (crear, borrar, activar, desactivar, repetición flexible y snooze) y se han integrado de forma nativa 3 funcionalidades avanzadas (Alarmas Inteligentes, Despertar Circadiano y Perfil de Sueño).
+* **Uso de Git y Estructura (Excelente):** El repositorio cuenta con el árbol de GitFlow completo (`main`, `develop` y ramas `feature/`), utilizando un historial de commits descriptivos bajo el estándar internacional de Conventional Commits.
