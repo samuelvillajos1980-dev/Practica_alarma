@@ -58,8 +58,8 @@ public class Main {
         manager.getSleepTracker().printGlobalReport();
         Alarm alarmaTrabajo = new Alarm(8, 30, new java.util.ArrayList<>(), "Estudiar", Category.STUDY, sonidoTrabajo);
 
-// Cumpliendo el requisito de repetición flexible con un solo método:
-alarmaTrabajo.setRepeatWeekends(); 
-manager.addAlarm(alarmaTrabajo);
+        // Cumpliendo el requisito de repetición flexible con un solo método:
+        alarmaTrabajo.setRepeatWeekends(); 
+        manager.addAlarm(alarmaTrabajo);
     }
 }
